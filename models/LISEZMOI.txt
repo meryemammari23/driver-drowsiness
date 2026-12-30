@@ -1,0 +1,2 @@
+Placez ici eye_cnn.onnx (produit par train_eye_cnn.ipynb sur Google Colab).
+Sans ce fichier, le projet fonctionne normalement : seul le CNN est desactive.

@@ -1,0 +1,8 @@
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4
+scipy==1.17.1
+pygame==2.6.1
+requests==2.32.3
+pyserial==3.5
+onnxruntime>=1.18,<2     # facultatif : seulement pour le CNN oeil ouvert/ferme
